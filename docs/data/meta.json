@@ -1,11 +1,11 @@
 {
-  "stand": "2026-12-14T21:58+01:00",
+  "stand": "2026-12-16T01:28+01:00",
   "anzahl": {
-    "nester": 12164,
-    "einzeltiere": 16359,
-    "gesamt": 19537,
-    "gbif": 16261,
-    "deutschland": 62703
+    "nester": 12179,
+    "einzeltiere": 16366,
+    "gesamt": 19539,
+    "gbif": 16270,
+    "deutschland": 62789
   },
   "saison_start_monat": 4,
   "sekundaer_ab_monat": 8,
